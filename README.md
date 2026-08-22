@@ -3,6 +3,11 @@
   <h1>AniTail Desktop</h1>
   <p>Native YouTube Music desktop client for Windows, macOS and Linux.</p>
 
+  📰 **News:** [Gnews](https://akiled.org)
+
+[![Discord server](https://img.shields.io/discord/1196139193664028762.svg?label=&labelColor=6A7EC2&color=7389D8&logo=discord&logoColor=FFFFFF)](https://discord.gg/fvskrQZb9j)
+[![Gnews](https://img.shields.io/badge/News-Gnews-blue?logo=rss&logoColor=white)](https://akiled.org)
+
   <p>
     <a href="https://github.com/Animetailapp/Anitail-Desktop/releases/latest">
       <img src="https://img.shields.io/github/v/release/Animetailapp/Anitail-Desktop?style=for-the-badge" alt="Latest release">
